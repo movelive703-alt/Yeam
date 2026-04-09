@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yam Party - عالمك للدردشة والمرح</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff3d71;
+            --secondary-color: #6a11cb;
+            --bg-dark: #0a0a0c;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: radial-gradient(circle at top, #1a1a2e 0%, var(--bg-dark) 100%);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding-bottom: 50px;
+        }
+
+        /* الجزء الخاص بالمقدمة */
+        header {
+            width: 100%;
+            padding: 20px 5%;
+            text-align: right;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        .hero {
+            margin-top: 40px;
+            text-align: center;
+            padding: 0 20px;
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #fff, var(--primary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #a0a0a0;
+            margin-bottom: 30px;
+        }
+
+        /* زر التحميل */
+        .install-btn {
+            background: linear-gradient(45deg, var(--primary-color), #ff7e5f);
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 10px 30px rgba(255, 61, 113, 0.4);
+            transition: 0.3s;
+            margin-bottom: 40px;
+        }
+
+        .install-btn:hover { transform: translateY(-3px); }
+
+        /* واجهة الموبايل والصور */
+        .phone-ui {
+            width: 320px;
+            height: 550px;
+            background: #000;
+            border: 8px solid #333;
+            border-radius: 40px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 4px;
+            height: 100%;
+            padding: 6px;
+        }
+
+        .user-box {
+            position: relative;
+            background: #1e1e1e;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .user-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .user-label {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background: rgba(0,0,0,0.6);
+            padding: 2px 8px;
+            border-radius: 8px;
+            font-size: 10px;
+            color: #eee;
+        }
+
+        .active-user { border: 2px solid var(--primary-color); }
+
+        .controls {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .icon-btn {
+            width: 42px;
+            height: 42px;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(8px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        .end-call { background: #ff3d71; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Yam Party</div>
+    </header>
+
+    <main class="hero">
+        <h1>استمتع بأقوى الحفلات الصوتية في Yam Party</h1>
+        <p>دردشة فيديو وصوت بجودة فائقة. التقي بأصدقاء جدد وشاركهم لحظاتك في غرف دردشة تفاعلية.</p>
+
+        <a href="https://github.com/movelive703-alt/Yom/releases/download/1.0/Yam.party_1.0_sign.apk">
+            تثبيت Yam Party مجاناً
+        </a>
+
+        <div class="phone-ui">
+            <div class="video-grid">
+                <div class="user-box active-user">
+                    <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=300" alt="1">
+                    <div class="user-label">أنت (مباشر)</div>
+                </div>
+                <div class="user-box">
+                    <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=300" alt="2">
+                    <div class="user-label">مستخدم 2</div>
+                </div>
+                <div class="user-box">
+                    <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=300" alt="3">
+                    <div class="user-label">مستخدم 3</div>
+                </div>
+                <div class="user-box">
+                    <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=300" alt="4">
+                    <div class="user-label">مستخدم 4</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="icon-btn">📷</div>
+                <div class="icon-btn end-call">📞</div>
+                <div class="icon-btn">🎤</div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('dlBtn').addEventListener('click', function() {
+            this.innerText = "جاري التحميل...";
+            setTimeout(() => {
+                alert("بدأ تحميل التطبيق. يرجى تثبيته يدوياً بمجرد انتهاء التنزيل.");
+                this.innerText = "تثبيت Yam Party مجاناً";
+            }, 1500);
+        });
+    </script>
+
+</body>
+</html>
